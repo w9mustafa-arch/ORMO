@@ -1,0 +1,38 @@
+name: Clean URLs
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rewrite URLs
+        run: |
+          cat > fix.py << 'EOF'
+          import re, glob
+          files = [f for f in glob.glob('**/*.html', recursive=True) + glob.glob('**/sitemap.xml', recursive=True)
+                   if 'node_modules' not in f]
+          for f in files:
+              s = open(f, encoding='utf-8').read()
+              o = s
+              s = s.replace('https://zovo.ma/index.html', 'https://zovo.ma/')
+              s = re.sub(r'https://zovo\.ma/([\w-]+)\.html', r'https://zovo.ma/\1', s)
+              s = re.sub(r'href="index\.html(#[^"]*)?"', lambda m: 'href="/' + (m.group(1) or '') + '"', s)
+              s = re.sub(r'href="(?!https?:|tel:|mailto:|#|/)([\w-]+)\.html(#[^"]*)?"',
+                         lambda m: 'href="/' + m.group(1) + (m.group(2) or '') + '"', s)
+              s = re.sub(r'(<h3 class="svc-sidebar-title">[^<]*)</h2>', r'\1</h3>', s)
+              s = re.sub(r'aria-label="(Informations SEO [^"]*)"',
+                         lambda m: 'aria-label="' + re.sub(r'<[^>]+>', ' ', m.group(1)).replace('  ', ' ') + '"', s)
+              if s != o:
+                  open(f, 'w', encoding='utf-8').write(s)
+                  print('updated', f)
+          EOF
+          python3 fix.py
+          rm fix.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Clean URLs: remove .html" && git push

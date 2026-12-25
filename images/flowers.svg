@@ -1,0 +1,93 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="flowerPetal" cx="40%" cy="40%">
+      <stop offset="0%" style="stop-color:#ff69b4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4047a;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="flowerCenter" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#f0c040;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4a520;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="stemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3ddc84;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a8a4a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2ab86a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a6a4a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="400" fill="#111815" rx="20"/>
+
+  <!-- Main stem -->
+  <path d="M 200 380 Q 195 300, 200 200 Q 205 100, 200 40" stroke="url(#stemGrad)" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- Leaves -->
+  <g id="leaf1">
+    <ellipse cx="140" cy="180" rx="35" ry="18" fill="url(#leafGrad)" transform="rotate(-35 140 180)"/>
+    <path d="M 160 190 Q 140 185, 125 195" stroke="#1a6a4a" stroke-width="1.5" fill="none" opacity="0.6"/>
+  </g>
+
+  <g id="leaf2">
+    <ellipse cx="260" cy="240" rx="35" ry="18" fill="url(#leafGrad)" transform="rotate(35 260 240)"/>
+    <path d="M 240 250 Q 260 245, 275 255" stroke="#1a6a4a" stroke-width="1.5" fill="none" opacity="0.6"/>
+  </g>
+
+  <!-- Flower 1 (main) - Rose -->
+  <g id="flower1" transform="translate(200, 50)">
+    <!-- Petals back layer -->
+    <circle cx="0" cy="-35" r="18" fill="url(#flowerPetal)" opacity="0.7"/>
+    <circle cx="30" cy="-20" r="18" fill="url(#flowerPetal)" opacity="0.7"/>
+    <circle cx="30" cy="20" r="18" fill="url(#flowerPetal)" opacity="0.7"/>
+    <circle cx="0" cy="35" r="18" fill="url(#flowerPetal)" opacity="0.7"/>
+    <circle cx="-30" cy="20" r="18" fill="url(#flowerPetal)" opacity="0.7"/>
+    <circle cx="-30" cy="-20" r="18" fill="url(#flowerPetal)" opacity="0.7"/>
+
+    <!-- Petals front layer -->
+    <circle cx="0" cy="-25" r="15" fill="url(#flowerPetal)"/>
+    <circle cx="22" cy="-12" r="15" fill="url(#flowerPetal)"/>
+    <circle cx="22" cy="12" r="15" fill="url(#flowerPetal)"/>
+    <circle cx="0" cy="25" r="15" fill="url(#flowerPetal)"/>
+    <circle cx="-22" cy="12" r="15" fill="url(#flowerPetal)"/>
+    <circle cx="-22" cy="-12" r="15" fill="url(#flowerPetal)"/>
+
+    <!-- Center -->
+    <circle cx="0" cy="0" r="12" fill="url(#flowerCenter)"/>
+    <circle cx="0" cy="0" r="8" fill="#c08a00" opacity="0.8"/>
+  </g>
+
+  <!-- Flower 2 (side) - smaller -->
+  <g id="flower2" transform="translate(120, 100)">
+    <!-- Petals -->
+    <circle cx="0" cy="-18" r="10" fill="url(#flowerPetal)"/>
+    <circle cx="16" cy="-9" r="10" fill="url(#flowerPetal)"/>
+    <circle cx="16" cy="9" r="10" fill="url(#flowerPetal)"/>
+    <circle cx="0" cy="18" r="10" fill="url(#flowerPetal)"/>
+    <circle cx="-16" cy="9" r="10" fill="url(#flowerPetal)"/>
+    <circle cx="-16" cy="-9" r="10" fill="url(#flowerPetal)"/>
+
+    <!-- Center -->
+    <circle cx="0" cy="0" r="7" fill="url(#flowerCenter)"/>
+  </g>
+
+  <!-- Flower 3 (side) - smaller -->
+  <g id="flower3" transform="translate(280, 130)">
+    <!-- Petals -->
+    <circle cx="0" cy="-18" r="10" fill="url(#flowerPetal)"/>
+    <circle cx="16" cy="-9" r="10" fill="url(#flowerPetal)"/>
+    <circle cx="16" cy="9" r="10" fill="url(#flowerPetal)"/>
+    <circle cx="0" cy="18" r="10" fill="url(#flowerPetal)"/>
+    <circle cx="-16" cy="9" r="10" fill="url(#flowerPetal)"/>
+    <circle cx="-16" cy="-9" r="10" fill="url(#flowerPetal)"/>
+
+    <!-- Center -->
+    <circle cx="0" cy="0" r="7" fill="url(#flowerCenter)"/>
+  </g>
+
+  <!-- Decorative sparkles -->
+  <circle cx="250" cy="60" r="3" fill="#f0c040" opacity="0.6"/>
+  <circle cx="150" cy="140" r="2" fill="#f0c040" opacity="0.5"/>
+  <circle cx="300" cy="200" r="2" fill="#3ddc84" opacity="0.4"/>
+</svg>

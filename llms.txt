@@ -1,0 +1,19 @@
+﻿# Zovo - Service de Livraison Express Marrakech
+
+Zovo est un service de livraison rapide à Marrakech disponible 24h/24 et 7j/7. Nous livrons des repas (KFC, McDonald's, Pizza Hut), des médicaments, des courses, des fleurs et proposons un service de pressing.
+
+## Comment commander
+
+Vous pouvez commander directement via notre numéro WhatsApp : +212 6 38 91 37 33.
+Nous garantissons une réponse en moins de 5 minutes et une livraison entre 20 et 45 minutes.
+
+## Nos services
+- Restauration (KFC, McDonald's, Pizza Hut)
+- Pharmacie (livraison de nuit incluse)
+- Courses et épicerie
+- Pressing
+- Fleurs
+- Golf & Tourisme
+
+## Zones desservies
+Nous couvrons tout Marrakech (Guéliz, Médina, Hivernage, Agdal, Palmeraie, etc.).

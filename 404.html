@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Introuvable (404) | Zovo</title>
+  <meta name="description" content="Oups ! La page que vous cherchez sur Zovo n'existe pas. Retournez à l'accueil pour commander.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="images/logo.svg" type="image/png">
+  <link rel="apple-touch-icon" href="images/logo.svg">
+  <meta name="theme-color" content="#0b0f0e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="preload" href="style.css" as="style">
+  <link rel="stylesheet" href="style.css">
+  <meta name="google-site-verification" content="gszcCrOet4H9jpN4Lco5AIYTKfwyTe8vID69P5hWjK8" />
+  <style>
+    @keyframes float404 {
+      0% { transform: translateY(0px) scale(1); filter: drop-shadow(0 0 15px rgba(61,220,132,0.2)); }
+      50% { transform: translateY(-20px) scale(1.02); filter: drop-shadow(0 0 35px rgba(61,220,132,0.6)); }
+      100% { transform: translateY(0px) scale(1); filter: drop-shadow(0 0 15px rgba(61,220,132,0.2)); }
+    }
+    .animated-404 {
+      animation: float404 4s ease-in-out infinite;
+      background: linear-gradient(135deg, var(--green), #fff);
+      background-clip: text; /* standard standard */
+      -webkit-background-clip: text; /* webkit specific */
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+    .bg-pattern {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: radial-gradient(rgba(61,220,132,0.15) 1px, transparent 1px);
+      background-size: 30px 30px;
+      opacity: 0.5;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .glow-bg {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(61,220,132,0.15) 0%, rgba(11,15,14,0) 70%);
+      z-index: 0;
+      animation: pulseGlow 4s ease-in-out infinite;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.5; transform: translate(-50%, -50%) scale(1); }
+      50% { opacity: 1; transform: translate(-50%, -50%) scale(1.3); }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="/" class="nav-logo" aria-label="Zovo accueil">
+      <img src="images/logo.svg" alt="Zovo" width="120" height="36" style="height: 36px; width: auto; object-fit: contain;">
+      <span>zovo.</span>
+    </a>
+    <div class="nav-links">
+      <a href="/" class="nav-a">Accueil</a>
+      <div class="nav-drop">
+        <button class="nav-a" aria-haspopup="true">Services ▾</button>
+        <div class="nav-drop-menu">
+          <div class="drop-section">Restauration</div>
+          <a class="drop-item" href="/kfc"><span class="drop-ico">🍗</span>KFC</a>
+          <a class="drop-item" href="/macdonald"><span class="drop-ico">🍔</span>McDonald's</a>
+          <a class="drop-item" href="/pizzahut"><span class="drop-ico">🍕</span>Pizza Hut</a>
+          <div class="drop-sep"></div>
+          <div class="drop-section">Autres services</div>
+          <a class="drop-item" href="/pharmacy"><span class="drop-ico">💊</span>Pharmacie</a>
+          <a class="drop-item" href="/stores"><span class="drop-ico">🛒</span>Courses</a>
+          <a class="drop-item" href="/pressing"><span class="drop-ico">👔</span>Pressing</a>
+          <a class="drop-item" href="/fleurs"><span class="drop-ico">🌸</span>Fleurs</a>
+          <a class="drop-item" href="/luxury"><span class="drop-ico">⛳</span>Golf & Tourist</a>
+        </div>
+      </div>
+      <a href="/about" class="nav-a">À propos</a>
+      <a href="/contact" class="nav-a">Contact</a>
+    </div>
+    <div class="nav-right">
+      <button class="nav-toggle" id="themeToggle" aria-label="Changer le thème">
+        <div class="nav-toggle-dot"></div>
+      </button>
+      <a href="https://wa.me/212638913733" target="_blank" rel="noopener" class="nav-cta" aria-label="Commander maintenant">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Commander
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir menu" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- DRAWER (MOBILE) -->
+  <div class="overlay" id="overlay" aria-hidden="true"></div>
+  <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu navigation">
+    <div class="drawer-head">
+      <span class="nav-logo"><img src="images/logo.svg" alt="Zovo" width="120" height="36" style="height: 36px; width: auto; object-fit: contain;"><span>zovo.</span></span>
+      <button class="drawer-x" id="drawerX" aria-label="Fermer le menu">✕</button>
+    </div>
+    <div class="drawer-body">
+      <a href="/" class="drawer-a"><span class="drawer-ico">🏠</span>Accueil</a>
+      <div class="drawer-sec">Restauration</div>
+      <a href="/kfc" class="drawer-a"><span class="drawer-ico">🍗</span>KFC</a>
+      <a href="/macdonald" class="drawer-a"><span class="drawer-ico">🍔</span>McDonald's</a>
+      <a href="/pizzahut" class="drawer-a"><span class="drawer-ico">🍕</span>Pizza Hut</a>
+      <div class="drawer-sec">Autres services</div>
+      <a href="/pharmacy" class="drawer-a"><span class="drawer-ico">💊</span>Pharmacie</a>
+      <a href="/stores" class="drawer-a"><span class="drawer-ico">🛒</span>Courses</a>
+      <a href="/pressing" class="drawer-a"><span class="drawer-ico">👔</span>Pressing</a>
+      <a href="/fleurs" class="drawer-a"><span class="drawer-ico">🌸</span>Fleurs</a>
+      <a href="/luxury" class="drawer-a"><span class="drawer-ico">⛳</span>Golf & Tourist</a>
+      <div class="drawer-sec">Pages</div>
+      <a href="/about" class="drawer-a"><span class="drawer-ico">ℹ️</span>À propos</a>
+      <a href="/destination" class="drawer-a"><span class="drawer-ico">🌍</span>Destination</a>
+      <a href="/contact" class="drawer-a"><span class="drawer-ico">📞</span>Contact</a>
+    </div>
+    <a href="https://wa.me/212638913733" target="_blank" rel="noopener" class="drawer-cta">Commander maintenant</a>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main style="position: relative; display: flex; align-items: center; justify-content: center; min-height: 80vh; text-align: center; padding: 120px 20px; overflow: hidden;">
+    <div class="bg-pattern" aria-hidden="true"></div>
+    <div class="glow-bg" aria-hidden="true"></div>
+    <div style="position: relative; z-index: 10;">
+      <h1 class="animated-404" style="font-size: clamp(100px, 20vw, 220px); font-weight: 800; line-height: 1; margin-bottom: 0; letter-spacing: -6px;">404</h1>
+      <h2 style="font-size: clamp(24px, 5vw, 40px); font-weight: 800; color: var(--text); margin-bottom: 16px; letter-spacing: -1px; text-transform: uppercase;">Zone Hors Périmètre.</h2>
+      <p style="font-size: 16px; color: var(--text2); max-width: 480px; margin: 0 auto 32px; line-height: 1.6;">Il semblerait que vous vous soyez aventuré trop loin. Notre livreur ne trouve pas cette page, mais il peut toujours vous livrer vos plats préférés partout à Marrakech !</p>
+      
+      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+        <a href="/" class="btn-green" style="position: relative; z-index: 2; display: inline-flex; align-items: center; justify-content: center; padding: 16px 32px; background: var(--green); color: #0b0f0e; font-size: 15px; font-weight: 700; border-radius: var(--r-md); transition: all 0.2s;">
+          Retour à l'accueil
+        </a>
+        <a href="https://wa.me/212638913733" class="btn-ghost" style="position: relative; z-index: 2; display: inline-flex; align-items: center; justify-content: center; padding: 16px 32px; background: var(--surface); color: var(--text); border: 1px solid var(--border2); font-size: 15px; font-weight: 600; border-radius: var(--r-md); transition: all 0.2s;">
+          Commander par WhatsApp
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="images/logo.svg" alt="Zovo" width="120" height="36" style="height: 36px; width: auto; object-fit: contain;"><span>zovo.</span></div>
+        <p class="footer-desc">Service de livraison à domicile à Marrakech, disponible 24h/24 et 7j/7 pour tous vos besoins quotidiens.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/212638913733" target="_blank" rel="noopener" class="footer-social" aria-label="WhatsApp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <a href="https://facebook.com/zovo.ma" target="_blank" rel="noopener" class="footer-social" aria-label="Facebook">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.234 2.686.234v2.953h-1.514c-1.491 0-1.956.927-1.956 1.877v2.255h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+          </a>
+          <a href="https://instagram.com/zovo.ma" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-h">Services</h3>
+        <ul class="footer-links">
+          <li><a href="/kfc" class="footer-link">Livraison KFC</a></li>
+          <li><a href="/macdonald" class="footer-link">Livraison McDonald's</a></li>
+          <li><a href="/pizzahut" class="footer-link">Livraison Pizza Hut</a></li>
+          <li><a href="/pharmacy" class="footer-link">Pharmacie</a></li>
+          <li><a href="/stores" class="footer-link">Courses</a></li>
+          <li><a href="/pressing" class="footer-link">Pressing</a></li>
+          <li><a href="/fleurs" class="footer-link">Fleurs</a></li>
+          <li><a href="/luxury" class="footer-link">Golf & Tourist</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-h">Liens</h3>
+        <ul class="footer-links">
+          <li><a href="/" class="footer-link">Accueil</a></li>
+          <li><a href="/about" class="footer-link">À propos</a></li>
+          <li><a href="/destination" class="footer-link">Destination</a></li>
+          <li><a href="/contact" class="footer-link">Contact</a></li>
+          <li><a href="sitemap.xml" class="footer-link">Plan du site</a></li>
+          <li><a href="/privacy" class="footer-link">Confidentialité</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-h">Contact</h3>
+        <ul class="footer-links">
+          <li><a href="tel:+212638913733" class="footer-link">+212 6 38 91 37 33</a></li>
+          <li><a href="https://wa.me/212638913733" target="_blank" rel="noopener" class="footer-link">WhatsApp</a></li>
+          <li><span class="footer-link" style="cursor:default;">Marrakech, Maroc</span></li>
+          <li><span class="footer-link" style="cursor:default;">Disponible 24h/24 · 7j/7</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ZOVO — Tous droits réservés</span>
+      <span><a href="/privacy">Confidentialité</a> · <a href="/terms">Conditions d'utilisation</a> · <a href="sitemap.xml">Sitemap</a></span>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
